@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나니 설기 옹심이와 햄쪽이 커플의 크리스마스 트리</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="메리 크리스마스!">
+<meta property="og:description" content="트리에 달린 선물을 하나씩 눌러 보세요.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { --ink:#2b2420; --sky:#c5dcea; --snow:#fffdf8; --tree:#3f7d58; --red:#d8433b; --yellow:#f4c04e; }
+* { box-sizing:border-box; }
+body { margin:0; min-height:100svh; overflow-x:hidden; color:var(--ink); font:400 1.25rem/1.5 Gaegu, "Malgun Gothic", sans-serif;
+  background:var(--sky); display:flex; flex-direction:column; align-items:center; }
+header { text-align:center; padding:1.25rem 1rem .25rem; }
+h1 { margin:0; font-size:clamp(2rem, 6vw, 3.25rem); line-height:1.1; }
+header p { margin:.35rem 0 0; }
+.stage { position:relative; z-index:1; width:min(94vw, 60svh, 640px); min-width:300px; container-type:inline-size; aspect-ratio:600/760; }
+.stage > svg { width:100%; height:100%; display:block; }
+.gift { position:absolute; width:14%; padding:0; border:0; background:none; color:inherit; cursor:pointer;
+  font:700 clamp(.8rem, 3.2cqw, 1.15rem)/1 Gaegu, "Malgun Gothic", sans-serif; translate:-50% 0;
+  transform-origin:50% 0; animation:sway 3.6s ease-in-out infinite alternate; }
+.gift svg { width:100%; display:block; overflow:visible; }
+.gift span { display:inline-block; margin-top:3px; padding:3px 7px; white-space:nowrap; background:var(--snow); border:2px solid var(--ink); border-radius:6px; }
+.gift .lid { transition:transform .25s; }
+.gift:hover .lid, .gift.opened .lid { transform:translateY(-9px) rotate(-7deg); }
+.gift.opened span { background:var(--yellow); }
+:focus-visible { outline:4px solid var(--red); outline-offset:4px; border-radius:8px; }
+@keyframes sway { from { rotate:-3deg } to { rotate:3deg } }
+.flake { position:fixed; top:-12px; border-radius:50%; background:var(--snow); pointer-events:none; animation:fall linear infinite; }
+@keyframes fall { to { transform:translate(40px, 105vh) } }
+dialog { width:min(94vw, 860px); max-height:94svh; padding:0; overflow:auto; color:inherit; background:var(--snow); border:3px solid var(--ink); border-radius:14px; }
+dialog::backdrop { background:#1d2f3dbf; }
+.card { display:grid; grid-template-columns:minmax(0, 400px) 1fr; }
+.photo { background:#eadfce; display:grid; align-items:center; }
+.photo iframe { display:block; width:100%; height:640px; border:0; }
+.letter { padding:3.75rem 2rem 2rem; display:flex; flex-direction:column; }
+.letter h2 { margin:0 0 .75rem; font-size:2rem; line-height:1.2; word-break:keep-all; }
+.letter p { margin:0; font-size:1.45rem; white-space:pre-line; word-break:keep-all; }
+.letter .from { margin:1.25rem 0 2rem; text-align:right; font-weight:700; }
+.letter a { margin-top:auto; color:inherit; font-size:1.05rem; }
+.close { position:sticky; float:right; top:10px; margin:10px 10px -54px 0; z-index:1; width:44px; height:44px; cursor:pointer;
+  font:700 1.5rem/1 sans-serif; color:var(--ink); background:var(--yellow); border:3px solid var(--ink); border-radius:50%; }
+footer { flex:1; width:100%; margin-top:-70px; padding:80px 1rem 1.25rem; background:var(--snow); text-align:center; font-size:1.05rem; }
+footer a { color:inherit; position:relative; z-index:2; }
+@media (max-width:700px) { .card { grid-template-columns:1fr; } .letter { padding:1.5rem; } }
+@media (prefers-reduced-motion:reduce) { .gift, .flake { animation:none; } .flake { display:none; } .gift .lid { transition:none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>메리 크리스마스!</h1>
+  <p>트리에 달린 선물을 하나씩 눌러 보세요.</p>
+</header>
+
+<main class="stage" id="stage">
+  <svg viewBox="0 0 600 760" aria-hidden="true" stroke="var(--ink)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="300" cy="728" rx="250" ry="24" fill="#dfeaf0" stroke="none"/>
+    <path d="M268 630h64l6 92q-38 12-76 0z" fill="#8a5a3c"/>
+    <g fill="var(--tree)">
+      <path d="M300 330Q400 520 556 640q-34 26-68 4-30 26-64 4-30 24-62 2-32 24-62 0-30 24-62 0-32 22-62-2-34 22-64-4-34 22-68-4 156-120 256-310z"/>
+      <path d="M300 190Q376 350 484 446q-28 24-60 4-28 24-62 2-30 22-62 0-32 22-62 0-34 22-62-2-32 20-60-4 108-96 184-256z"/>
+      <path d="M300 62Q346 190 424 268q-28 22-60 4-30 22-64 0-34 22-64 0-32 18-60-4 78-78 124-206z"/>
+    </g>
+    <path d="M300 14l15 31 34 5-25 24 6 34-30-16-30 16 6-34-25-24 34-5z" fill="var(--yellow)"/>
+  </svg>
+</main>
+
+<footer>
+  사진·그림 출처:
+  <a href="https://www.instagram.com/nani_seolgi_ongsim/" target="_blank" rel="noopener">인스타그램 @nani_seolgi_ongsim</a>,
+  <a href="https://www.instagram.com/ham_jjoki/" target="_blank" rel="noopener">햄쪽이 커플 | 쁠루문 @ham_jjoki</a>
+</footer>
+
+<dialog id="dialog" aria-labelledby="title">
+  <button class="close" aria-label="편지 닫기">×</button>
+  <div class="card">
+    <div class="photo" id="photo"></div>
+    <article class="letter">
+      <h2 id="title"></h2>
+      <p id="text"></p>
+      <p class="from" id="from"></p>
+      <a id="source" target="_blank" rel="noopener">원본 게시물 보기</a>
+    </article>
+  </div>
+</dialog>
+
+<script>
+// 편지를 바꾸려면 title, text만 고치면 됩니다. ig = 인스타 게시물 코드, x/y = 트리 위 위치(%)
+const gifts = [
+  { name:'나니', x:50, y:19, color:'#d8433b', ig:'C5Tis7UptJf', title:'곰돌이 나니가',
+    text:'메리 크리스마스!\n오늘은 내가 산타 할아버지 대신이야.\n선물은 따뜻한 포옹 한 번.\n간식으로 갚아도 돼.' },
+  { name:'설기', x:39, y:36, color:'#f3a6b5', ig:'C1Zb3s7rgGq', title:'하얀 눈송이 설기가',
+    text:'창밖에 눈이 오면\n나를 한 번 떠올려 줘.\n폭신하고 하얀 마음을\n너에게 보낼게.' },
+  { name:'꿀빵이', x:61, y:37, color:'#f4c04e', ig:'DhUzrXgmUIq', title:'선물을 고르는 꿀빵이가',
+    text:'산타 할아버지가 물어봤어.\n어떤 선물을 갖고 싶냐고.\n한참 고민했는데\n역시 너랑 노는 게 제일 좋아!' },
+  { name:'옹심이', x:33, y:53, color:'#6fa8c9', ig:'DHS_UysTAYx', title:'물만두 옹심이가',
+    text:'올해도 씩씩하게 잘 해냈지?\n내가 다 보고 있었어.\n오늘은 아무 걱정 말고\n맛있는 거 많이 먹자.' },
+  { name:'흑빵이', x:67, y:53, color:'#d8433b', ig:'DgpQzm0EwQc', title:'붕어빵을 찾은 흑빵이가',
+    text:'추운 날엔 역시 붕어빵이지!\n특별히 너한테도 나눠 줄게.\n머리랑 꼬리 중에 골라.\n따뜻할 때 얼른 먹자!' },
+  { name:'나니와 옹심이', x:21, y:71, color:'#f4c04e', ig:'DhPxBlxI067', title:'산타를 기다리는 나니와 옹심이가',
+    text:'트리도 준비 끝!\n이제 산타 할아버지만 오면 돼.\n오늘 밤엔 같이 기다리자.\n먼저 잠들면 깨워 줄게.' },
+  { name:'햄쪽이 커플', x:50, y:70, color:'#f3a6b5', ig:'DgX9EmaP2_h', title:'트리를 꾸미는 햄쪽이 커플이',
+    text:'우리도 트리를 꾸몄어!\n선물 상자도 잔뜩 있어.\n올해의 마지막 날까지\n따뜻하고 행복하게 보내!' },
+  { name:'행운 햄쪽이', x:79, y:71, color:'#6fa8c9', ig:'Df5eWhzTGKZ', title:'행운을 모은 햄쪽이들이',
+    text:'네잎클로버를 한가득 모았어.\n전부 네 거야!\n새해에는 좋은 일이\n볼주머니만큼 가득하길!' },
+];
+
+const $ = id => document.getElementById(id);
+
+gifts.forEach((g, i) => {
+  const b = document.createElement('button');
+  b.className = 'gift';
+  b.style.cssText = `left:${g.x}%;top:${g.y}%;animation-delay:${-i * .7}s`;
+  b.setAttribute('aria-label', `${g.name}의 선물 열기`);
+  b.innerHTML = `<svg viewBox="0 0 80 84" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round" aria-hidden="true">
+    <path d="M40 0v18" fill="none"/>
+    <path d="M10 42h60v38H10z" fill="${g.color}"/><path d="M34 42h12v38H34z" fill="var(--snow)"/>
+    <g class="lid"><path d="M40 28Q14 6 16 24q2 8 24 4Q66 32 64 22 62 8 40 28z" fill="var(--snow)"/>
+    <path d="M5 28h70v15H5z" fill="${g.color}"/><path d="M34 28h12v15H34z" fill="var(--snow)"/></g></svg><span>${g.name}</span>`;
+  b.onclick = () => { b.classList.add('opened'); openGift(g); };
+  $('stage').append(b);
+});
+
+function openGift(g) {
+  const frame = document.createElement('iframe');
+  frame.title = `${g.name} 사진`;
+  frame.src = `https://www.instagram.com/p/${g.ig}/embed/`;
+  frame.scrolling = 'no';
+  $('photo').replaceChildren(frame);
+  $('title').textContent = g.title;
+  $('text').textContent = g.text;
+  $('from').textContent = `${g.name} 보냄`;
+  $('source').href = `https://www.instagram.com/p/${g.ig}/`;
+  $('dialog').showModal();
+  $('dialog').scrollTop = 0;
+}
+
+document.querySelector('.close').onclick = () => $('dialog').close();
+$('dialog').onclick = e => { if (e.target === $('dialog')) $('dialog').close(); };
+$('dialog').onclose = () => { if (!$('dialog').open) $('photo').replaceChildren(); };
+
+// 인스타그램 임베드가 알려 주는 실제 높이에 맞춤
+addEventListener('message', e => {
+  if (e.origin !== 'https://www.instagram.com') return;
+  try {
+    const m = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
+    const frame = $('photo').firstChild;
+    if (m.type === 'MEASURE' && m.details.height > 0 && frame?.contentWindow === e.source) frame.style.height = m.details.height + 'px';
+  } catch {}
+});
+
+for (let i = 0; i < 36; i++) {
+  const f = document.createElement('i'), size = 4 + Math.random() * 7;
+  f.className = 'flake';
+  f.style.cssText = `left:${Math.random() * 100}%;width:${size}px;height:${size}px;animation-duration:${8 + Math.random() * 9}s;animation-delay:${-Math.random() * 17}s`;
+  document.body.prepend(f);
+}
+</script>
+</body>
+</html>
